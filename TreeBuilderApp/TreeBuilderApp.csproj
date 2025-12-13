@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>TreeBuilder</AssemblyName>
+    <RootNamespace>TreeBuilderApp</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Robert Foster</Authors>
+    <Description>Modern Directory Tree Browser and Security Auditor - Supports Active Directory and LDAP</Description>
+    <Company>Video Scripts</Company>
+    <Product>TreeBuilder Modern</Product>
+    <Copyright>Copyright © 2025 Robert Foster</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- DirectoryServices for LDAP/AD connectivity -->
+    <PackageReference Include="System.DirectoryServices" Version="8.0.0" />
+    <PackageReference Include="System.DirectoryServices.Protocols" Version="8.0.0" />
+    <PackageReference Include="System.DirectoryServices.AccountManagement" Version="8.0.0" />
+    
+    <!-- JSON for settings/export -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>
+

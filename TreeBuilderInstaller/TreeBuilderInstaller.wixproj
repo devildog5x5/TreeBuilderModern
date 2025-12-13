@@ -1,0 +1,11 @@
+<Project Sdk="WixToolset.Sdk/4.0.4">
+  <PropertyGroup>
+    <OutputType>Package</OutputType>
+    <InstallerPlatform>x64</InstallerPlatform>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <ProjectReference Include="..\TreeBuilderApp\TreeBuilderApp.csproj" />
+  </ItemGroup>
+</Project>
+

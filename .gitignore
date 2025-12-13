@@ -1,0 +1,33 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# NuGet
+packages/
+*.nupkg
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Build artifacts
+*.msi
+*.wixpdb
+*.wixobj
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
